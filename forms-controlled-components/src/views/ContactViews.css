@@ -1,0 +1,10 @@
+.main {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid black;
+}
+
+.userForm{
+    width: 500px;
+}
